@@ -1,21 +1,26 @@
+### Abbreviations
 * LMB - Left Mouse Button
 * RMB - Right Mouse Button
 
-Root Folder - folder where program will store all downloaded Blender builds.
+### Installation
+1. Place "Blender Version Manager.exe" somewhere on hard drive
+2. Open "Blender Version Manager.exe" file properties
+3. Under "General" tab next to "Security" label press "Unblock" to disable open file security warning
+4. Under "Compatibility" tab set "Run this program as an administrator"
+5. Execute "Blender Version Manager.exe"
 
-1. Place "Blender Version Manager.exe" somewere on hard drive
-    1. Open "Blender Version Manager.exe" file properties 
-    2. Under "Compatibility" tab set "Run this program as an administrator"
-    3. Under "General" tab next to "Security" label press "Unblock" to disable open file security warning
-2. Execute "Blender Version Manager.exe"
-3. By default Root Folder will be the same folder as you placed "Blender Version Manager.exe"
-
+### Main Window
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blender%20Version%20Manager%20Main%20Window.png)
 
-* - select new Root Folder
-* - open Root Folder in Windows File Explorer
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Red%20Dot.png) Path to Root Folder\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Green%20Dot.png) Select new Root Folder\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blue%20Dot.png) Open Root Folder in Windows File Explorer\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Violet%20Dot.png) List of downloaded Blender builds\
+Execute highlighted version of Blender\
+Delete build
 
-* list of downloaded Blender builds
+Root Folder - folder where program will store all downloaded Blender builds.\
+By default Root Folder will be the same folder as you placed "Blender Version Manager.exe".
 
 ### Tray Icon
 
