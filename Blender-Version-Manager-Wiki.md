@@ -1,5 +1,5 @@
-LMB - Left Mouse Button
-RMB - Right Mouse Button
+* LMB - Left Mouse Button
+* RMB - Right Mouse Button
 
 Root Folder - folder where program will store all downloaded Blender builds.
 
@@ -10,17 +10,25 @@ Root Folder - folder where program will store all downloaded Blender builds.
 2. Execute "Blender Version Manager.exe"
 3. By default Root Folder will be the same folder as you placed "Blender Version Manager.exe"
 
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blender%20Version%20Manager%20Main%20Window.png)
+
 * - select new Root Folder
 * - open Root Folder in Windows File Explorer
 
 * list of downloaded Blender builds
 
 ### Tray Icon
+
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blender%20Version%20Manager%20Tray%20Icon.png)
+
 * LMB Single Click - open program window
 * LMB Double Click - execute latest local version of Blender
 * RMB Single Click - open tray context menu
 
 ### Tray Icon Context Menu
+
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blender%20Version%20Manager%20Tray%20Context%20Menu.png)
+
 * - execute latest local version of Blender
 * - open program window
 * - close program window
