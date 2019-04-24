@@ -28,7 +28,8 @@ Root Folder - folder where program will store all downloaded Blender builds.
 ### Tray Icon Context Menu
 
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blender%20Version%20Manager%20Tray%20Context%20Menu.png)
-![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Red%20Dot.png) Execute latest local version of Blender
-* - open program window
-* - close program window
-* - quit program
+
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Red%20Dot.png) Execute latest local version of Blender\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Green%20Dot.png) Open program window\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blue%20Dot.png) Close program window\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Violet%20Dot.png) Quit program
