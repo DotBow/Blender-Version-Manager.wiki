@@ -9,6 +9,8 @@
 4. Under "Compatibility" tab set "Run this program as an administrator"
 5. Execute "Blender Version Manager.exe"
 
+If you are experiencing crashes or bugs please [open an issue](https://github.com/DotBow/Blender-Version-Manager/issues) or write a post at [Blenderartists topic](https://blenderartists.org/t/external-program-blender-version-manager-for-2-8). Program writes "b3d_version_manager.log" file next to "Blender Version Manager.exe".
+
 ## Main Window
 ### Title Bar
 
