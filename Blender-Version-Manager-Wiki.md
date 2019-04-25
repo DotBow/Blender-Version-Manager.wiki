@@ -1,40 +1,51 @@
-### Abbreviations
+## Abbreviations
 * LMB - Left Mouse Button
 * RMB - Right Mouse Button
 
-### Installation
+## Installation
 1. Place "Blender Version Manager.exe" somewhere on hard drive
 2. Open "Blender Version Manager.exe" file properties
 3. Under "General" tab next to "Security" label press "Unblock" to disable open file security warning
 4. Under "Compatibility" tab set "Run this program as an administrator"
 5. Execute "Blender Version Manager.exe"
 
-### Main Window
+## Main Window
+### Title Bar
+
+### Main Layout
+
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blender%20Version%20Manager%20Main%20Window.png)
 
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Red%20Dot.png) Path to Root Folder ¹\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Green%20Dot.png) Select new Root Folder\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blue%20Dot.png) Open Root Folder in Windows File Explorer\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Violet%20Dot.png) List of downloaded Blender builds\
-![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Yellow%20Dot.png) Execute highlighted version of Blender\
-![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Orange%20Dot.png) Delete build
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Yellow%20Dot.png) Execute highlighted build of Blender\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Orange%20Dot.png) Delete highlighted build
 
 ¹ Root Folder - folder where program will store all downloaded Blender builds.\
 By default Root Folder will be the same folder as you placed "Blender Version Manager.exe".
 
-### Tray Icon
+### Settings Menu
 
+![](https://raw.githubusercontent.com/DotBow/Blender-Version-Manager/master/wiki/Blender%20Version%20Manager%20Settings%20Menu.png)
+
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Red%20Dot.png) Run program when Windows starts\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Green%20Dot.png) Run program minimized to tray\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blue%20Dot.png) Automatically associate blend-file extension with latest Blender build
+
+## Tray Icon
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blender%20Version%20Manager%20Tray%20Icon.png)
 
 * LMB Single Click - open program window
-* LMB Double Click - execute latest local version of Blender
+* LMB Double Click - execute latest local build of Blender
 * RMB Single Click - open tray context menu
 
 ### Tray Icon Context Menu
 
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blender%20Version%20Manager%20Tray%20Context%20Menu.png)
 
-![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Red%20Dot.png) Execute latest local version of Blender\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Red%20Dot.png) Execute latest local build of Blender\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Green%20Dot.png) Open program window\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blue%20Dot.png) Close program window\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Violet%20Dot.png) Quit program
