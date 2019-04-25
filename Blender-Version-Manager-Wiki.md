@@ -12,6 +12,13 @@
 ## Main Window
 ### Title Bar
 
+![](https://raw.githubusercontent.com/DotBow/Blender-Version-Manager/master/wiki/Blender%20Version%20Manager%20Title%20Bar.png)
+
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Red%20Dot.png) Settings Menu\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Green%20Dot.png) Title bar with program version\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blue%20Dot.png) Minimize program window to Windows taskbar\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Violet%20Dot.png) Minimize program window to tray
+
 ### Main Layout
 
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blender%20Version%20Manager%20Main%20Window.png)
@@ -47,5 +54,5 @@ By default Root Folder will be the same folder as you placed "Blender Version Ma
 
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Red%20Dot.png) Execute latest local build of Blender\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Green%20Dot.png) Open program window\
-![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blue%20Dot.png) Close program window\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blue%20Dot.png) Minimize program window to tray\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Violet%20Dot.png) Quit program
