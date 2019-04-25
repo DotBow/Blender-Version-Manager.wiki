@@ -12,14 +12,14 @@
 ### Main Window
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blender%20Version%20Manager%20Main%20Window.png)
 
-![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Red%20Dot.png) Path to Root Folder\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Red%20Dot.png) Path to Root Folder ¹\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Green%20Dot.png) Select new Root Folder\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blue%20Dot.png) Open Root Folder in Windows File Explorer\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Violet%20Dot.png) List of downloaded Blender builds\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Yellow%20Dot.png) Execute highlighted version of Blender\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Orange%20Dot.png) Delete build
 
-Root Folder - folder where program will store all downloaded Blender builds.\
+¹ Root Folder - folder where program will store all downloaded Blender builds.\
 By default Root Folder will be the same folder as you placed "Blender Version Manager.exe".
 
 ### Tray Icon
