@@ -1,1 +1,1 @@
-Thanx for using Blender Version Manager and have a good day! 💖
+💖 Thanx for using Blender Version Manager! Have a good day!
