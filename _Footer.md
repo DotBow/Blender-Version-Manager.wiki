@@ -1,0 +1,1 @@
+Thanx for using Blender Version Manager and have a good day! 💖
