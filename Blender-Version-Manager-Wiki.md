@@ -9,7 +9,8 @@
 4. Under "Compatibility" tab set "Run this program as an administrator"
 5. Execute "Blender Version Manager.exe"
 
-If you are experiencing crashes or bugs please [open an issue](https://github.com/DotBow/Blender-Version-Manager/issues) or write a post at [Blenderartists topic](https://blenderartists.org/t/external-program-blender-version-manager-for-2-8). Program writes "b3d_version_manager.log" file next to "Blender Version Manager.exe".
+## Report a Bug
+If you are experiencing crashes or bugs please [open an issue](https://github.com/DotBow/Blender-Version-Manager/issues) or write a post at [Blenderartists topic](https://blenderartists.org/t/external-program-blender-version-manager-for-2-8). Describe exact steps to reproduce the issue and attach"b3d_version_manager.log" if it exists next to "Blender Version Manager.exe".
 
 ## Main Window
 ### Title Bar
@@ -25,15 +26,22 @@ If you are experiencing crashes or bugs please [open an issue](https://github.co
 
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blender%20Version%20Manager%20Main%20Window.png)
 
-![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Red%20Dot.png) Path to Root Folder ¹\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Red%20Dot.png) Path to Root Folder &sup1;\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Green%20Dot.png) Select new Root Folder\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Blue%20Dot.png) Open Root Folder in Windows File Explorer\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Violet%20Dot.png) List of downloaded Blender builds\
-![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Yellow%20Dot.png) Execute highlighted build of Blender\
+![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Yellow%20Dot.png) Execute highlighted build of Blender &sup2;\
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Orange%20Dot.png) Delete highlighted build
 
-¹ Root Folder - folder where program will store all downloaded Blender builds.\
-By default Root Folder will be the same folder as you placed "Blender Version Manager.exe".
+&sup1; Root Folder - folder where program will store all downloaded Blender builds.\
+By default Root Folder will be the same folder as you placed "Blender Version Manager.exe".\
+&sup2; Symbol ★ stands for the most recent local build of Blender. 
+
+![](https://raw.githubusercontent.com/DotBow/Blender-Version-Manager/master/wiki/Blender%20Version%20Manager%20Running%20Build.png)
+
+When Blender is running button highlighted with orange color and number in blue square on the right shows count of opened instances
+
+Tip: window can be dragged by holding middle mouse button anywhere on window!
 
 ### Settings Menu
 
