@@ -36,9 +36,9 @@ By default Root Folder will be the same folder as you placed "Blender Version Ma
 
 ![](https://raw.githubusercontent.com/DotBow/Blender-Version-Manager/master/wiki/Blender%20Version%20Manager%20Running%20Build.png)
 
-When Blender is running button highlighted with orange color and number in blue square on the right shows count of opened instances
+When Blender is running button highlighted with orange color and number in blue square on the right shows count of opened instances.
 
-Tip: window can be dragged by holding middle mouse button anywhere on window!
+Tip: Window can be dragged by holding middle mouse button anywhere on window!
 
 ### Settings Menu
 
