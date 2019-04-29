@@ -10,6 +10,9 @@
 5. Execute "Blender Version Manager.exe"
 
 ## Main Window
+
+Tip: Window can be dragged by holding middle mouse button anywhere on window!
+
 ### Title Bar
 
 ![](https://raw.githubusercontent.com/DotBow/Blender-Version-Manager/master/wiki/Blender%20Version%20Manager%20Title%20Bar.png)
@@ -37,8 +40,6 @@ By default Root Folder will be the same folder as you placed "Blender Version Ma
 ![](https://raw.githubusercontent.com/DotBow/Blender-Version-Manager/master/wiki/Blender%20Version%20Manager%20Running%20Build.png)
 
 When Blender is running button highlighted with orange color and number in blue square on the right shows count of opened instances.
-
-Tip: Window can be dragged by holding middle mouse button anywhere on window!
 
 ### Settings Menu
 
