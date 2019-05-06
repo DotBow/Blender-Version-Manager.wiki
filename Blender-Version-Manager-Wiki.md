@@ -6,8 +6,7 @@
 1. Place "Blender Version Manager.exe" somewhere on hard drive
 2. Open "Blender Version Manager.exe" file properties
 3. Under "General" tab next to "Security" label press "Unblock" to disable open file security warning
-4. Under "Compatibility" tab set "Run this program as an administrator"
-5. Execute "Blender Version Manager.exe"
+4. Execute "Blender Version Manager.exe"
 
 ## Main Window
 
