@@ -36,8 +36,7 @@ Tip: Window can be dragged by holding MMB anywhere on window!
 &sup1; Root Folder - folder where program will store all downloaded Blender builds.\
 By default Root Folder will be the same folder as you placed "Blender Version Manager.exe".
 
-**Note: Don't use UAC protected folders like "C:\Program Files" as Root Folder.\
-You can still use user folders like "Documents".**
+**Note: Don't use UAC protected folders like "C:\Program Files" as Root Folder. You can still use user folders like "Documents".**
 
 &sup2; Symbol ★ stands for the most recent local build of Blender. 
 
