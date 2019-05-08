@@ -1,16 +1,18 @@
 ## Abbreviations
 * LMB - Left Mouse Button
 * RMB - Right Mouse Button
+* MMB - Middle Mouse Button
 
 ## Installation
 1. Place "Blender Version Manager.exe" somewhere on hard drive
-2. Open "Blender Version Manager.exe" file properties
-3. Under "General" tab next to "Security" label press "Unblock" to disable open file security warning
-4. Execute "Blender Version Manager.exe"
+2. Execute "Blender Version Manager.exe"
+
+**Note: Don't use UAC protected folders like "C:\Program Files" for placing "Blender Version Manager.exe".\
+You can still use user folders like "Documents".**
 
 ## Main Window
 
-Tip: Window can be dragged by holding middle mouse button anywhere on window!
+Tip: Window can be dragged by holding MMB anywhere on window!
 
 ### Title Bar
 
@@ -33,7 +35,11 @@ Tip: Window can be dragged by holding middle mouse button anywhere on window!
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Orange%20Dot.png) Delete highlighted build
 
 &sup1; Root Folder - folder where program will store all downloaded Blender builds.\
-By default Root Folder will be the same folder as you placed "Blender Version Manager.exe".\
+By default Root Folder will be the same folder as you placed "Blender Version Manager.exe".
+
+**Note: Don't use UAC protected folders like "C:\Program Files" as Root Folder.\
+You can still use user folders like "Documents".**
+
 &sup2; Symbol ★ stands for the most recent local build of Blender. 
 
 ![](https://raw.githubusercontent.com/DotBow/Blender-Version-Manager/master/wiki/Blender%20Version%20Manager%20Running%20Build.png)
