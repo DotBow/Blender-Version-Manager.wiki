@@ -7,8 +7,7 @@
 1. Place "Blender Version Manager.exe" somewhere on hard drive
 2. Execute "Blender Version Manager.exe"
 
-**Note: Don't use UAC protected folders like "C:\Program Files" for placing "Blender Version Manager.exe".\
-You can still use user folders like "Documents".**
+**Note: Don't use UAC protected folders like "C:\Program Files" for placing "Blender Version Manager.exe". You can still use user folders like "Documents".**
 
 ## Main Window
 
