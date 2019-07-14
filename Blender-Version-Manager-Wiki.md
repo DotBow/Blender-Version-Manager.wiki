@@ -69,4 +69,4 @@ When Blender is running button highlighted with orange color and number in blue 
 ![](https://github.com/DotBow/Blender-Version-Manager/blob/master/wiki/Violet%20Dot.png) Quit program
 
 ## Report a Bug
-If you are experiencing crashes or bugs please [open an issue](https://github.com/DotBow/Blender-Version-Manager/issues) or write a post at [Blenderartists topic](https://blenderartists.org/t/external-program-blender-version-manager-for-2-8). Describe exact steps to reproduce the issue and attach"b3d_version_manager.log" if it exists next to "Blender Version Manager.exe".
+If you are experiencing crashes or bugs please [open an issue](https://github.com/DotBow/Blender-Version-Manager/issues) or write a post at [Blenderartists topic](https://blenderartists.org/t/external-program-blender-version-manager-for-2-8). Describe exact steps to reproduce the issue and attach "b3d_version_manager.log" if it exists next to "Blender Version Manager.exe".
